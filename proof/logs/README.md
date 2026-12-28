@@ -4,7 +4,7 @@
 
 | 文件 | 命令 | 结果 |
 | --- | --- | --- |
-| ci.log | npm ci --no-audit --no-fund | 150 packages，EXIT 0 |
+| ci.log | npm ci --no-audit --no-fund | 149 packages，EXIT 0 |
 | typecheck.log | npm run typecheck | EXIT 0 |
 | vitest.log | npx vitest run | 4 files / 32 tests passed，EXIT 0 |
 | golden.log | python scripts/golden.py | 12 膜系、288 抽检点、12 查询，EXIT 0 |

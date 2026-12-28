@@ -1,0 +1,8 @@
+tool=lighthouse@13.9.1 preset=desktop viewport=1440x900 runs=3 url=/
+run=1 | performance=100 | FCP=476ms | LCP=476ms | TBT=68ms | CLS=0 | SI=587ms
+run=2 | performance=100 | FCP=329ms | LCP=329ms | TBT=12ms | CLS=0 | SI=452ms
+run=3 | performance=100 | FCP=262ms | LCP=262ms | TBT=0ms | CLS=0 | SI=344ms
+medianPerformance=100
+threshold=90
+result=PASS
+mobileReference(not judged)=run=1 | performance=89 | FCP=760ms | LCP=760ms | TBT=451ms | CLS=0 | SI=1502ms

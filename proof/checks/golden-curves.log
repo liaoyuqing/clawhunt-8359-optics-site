@@ -1,0 +1,5 @@
+systems=12 angles=5 wavelengths=181 points=10860
+maxAbsDiffT=5.000e-7
+maxDiffPp=5.000e-5
+toleranceAbs=2e-6
+result=PASS

@@ -1,0 +1,12 @@
+files=7
+/_next/static/chunks/main-app-db2128ff664d6aa9.js | raw=557 | gzip=226
+/_next/static/chunks/webpack-068a5d2eb4b1f791.js | raw=3321 | gzip=1708
+/_next/static/chunks/619-ba102abea3e3d0e4.js | raw=8537 | gzip=3389
+/_next/static/chunks/app/page-5e8623f15ed110b3.js | raw=191 | gzip=168
+/_next/static/chunks/app/layout-eb5d54d85fc469eb.js | raw=3337 | gzip=1459
+/_next/static/chunks/255-f5a6d2adaaea6ff5.js | raw=173749 | gzip=46424
+/_next/static/chunks/4bd1b696-0974a6438dfebcf8.js | raw=173019 | gzip=54360
+totalGzipBytes=107734
+totalGzipKB=105.2
+budgetKB=200
+result=PASS

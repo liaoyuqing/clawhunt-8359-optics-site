@@ -1,0 +1,27 @@
+requirement_id,round,requirement,implementation,verification,rubric_ids
+R1-01,R1,6 个基础栏目可达（首页/膜系库/工艺能力/应用领域/质量与检测/联系询价）,src/app/page.tsx; src/app/films/page.tsx; src/app/capabilities/page.tsx; src/app/applications/page.tsx; src/app/quality/page.tsx; src/app/contact/page.tsx,e2e/navigation.spec.ts,F1
+R1-02,R1,首屏含两行 H1 主 CTA 次 CTA 深色光谱卡与四个数字条,src/app/page.tsx; src/components/HeroCard.tsx,e2e/home.spec.ts; proof/checks/layout-boxes.log,V1; V3; V9
+R1-03,R1,首页三个推荐膜系与四步流程,e2e/films-selector.spec.ts（首页内容由 spec 与截图覆盖）,V6; V8
+R1-04,R1,膜系库 12 张卡片由 film-systems.json 生成,src/app/films/page.tsx; src/components/FilmCard.tsx,e2e/films-selector.spec.ts; proof/checks/filter-matrix.log,F2; V6
+R1-05,R1,视觉对照参考图 1440×900 与 390×844,src/app/globals.css; 02-inputs/design/*.svg,e2e/films-selector.spec.ts（卡片盒子）; proof/screenshots/*.png,V1-V9
+R1-06,R1,颜色字号来自 tokens.json 且 computed style 可机检,src/app/globals.css; 02-inputs/design/tokens.json,e2e/home.spec.ts,V2; V3
+R1-07,R1,运行期零外域请求（字体图片统计均本地）,public/fonts/*.woff2; 无外部 URL,e2e/quality.spec.ts; proof/checks/external-requests.log,Q7
+R1-08,R1,全部合成与虚构声明，无真实数据与隐私,README.md; RIGHTS.md; Footer.tsx,人工审阅; e2e/quality.spec.ts（无外链）,AC4
+R2-01,R2,新增第 7 个栏目「选型器」,src/lib/navigation.ts; src/app/selector/page.tsx,e2e/navigation.spec.ts; e2e/films-selector.spec.ts,F1; F5
+R2-02,R2,按基底/波段/入射角筛选且结果与 12 膜系数据一致,src/lib/selector-state.ts; src/components/Selector.tsx,e2e/films-selector.spec.ts; proof/checks/filter-matrix.log,F2
+R2-03,R2,最多对比 3 个膜系，可加入/移除/清空，第 4 个被拒并 aria-live 提示,src/lib/selector-state.ts; src/components/Selector.tsx,e2e/films-selector.spec.ts; tests/negative-controls.test.ts,F3; F4
+R2-04,R2,曲线 300-1200 nm 181 点，特征矩阵法，非偏振平均,src/lib/optics.ts; src/components/ChartSvg.tsx,tests/optics.test.ts; 03-reference/scripts/golden.py,Q1; Q2
+R2-05,R2,筛选/角度/对比清单写入 URL，刷新直链后退可还原，非法参数回退默认,src/lib/selector-state.ts; src/components/Selector.tsx,e2e/films-selector.spec.ts,F5; F6
+R2-06,R2,空结果与非法参数有提示且可清除,src/components/Selector.tsx,e2e/films-selector.spec.ts,F6
+R2-07,R2,12 个详情页静态生成，未知 slug 与未知路由 404,src/app/films/[slug]/page.tsx; src/app/not-found.tsx,e2e/films-selector.spec.ts; proof/logs/build.log,F7; F8
+R2-08,R2,12 组 golden 查询 12/12 一致；288 个抽检点误差 ≤ 0.5pp；3 个手算样例,04-rubric/golden/golden.json; 02-inputs/data/golden-queries.json,tests/optics.test.ts; proof/checks/golden-*.log,Q1; Q2
+R3-01,R3,询价表单字段与服务端校验（必填/邮箱/长度/电话/同意）,src/lib/inquiry.ts; src/app/api/inquiry/route.ts; src/components/InquiryForm.tsx,tests/inquiry.test.ts; e2e/form.spec.ts,F9
+R3-02,R3,五类非法输入均 422 且给出字段错误,src/lib/inquiry.ts; src/app/api/inquiry/route.ts,e2e/form.spec.ts; tests/negative-controls.test.ts,F9
+R3-03,R3,合法提交 201 写入本地 NDJSON；同提交号幂等 200 返回原记录,src/lib/inquiry-store.ts; src/app/api/inquiry/route.ts,tests/inquiry.test.ts; e2e/form.spec.ts,F10; F11
+R3-04,R3,7 栏目键盘可达；移动菜单 Enter/Space 打开、焦点管理、Escape 关闭回调按钮,src/components/Header.tsx,e2e/navigation.spec.ts,F1; V4
+R3-05,R3,跳过链接与可见焦点态（轮廓 ≥ 2px）,src/app/layout.tsx; src/app/globals.css,e2e/navigation.spec.ts,V5
+R3-06,R3,axe 12 次扫描 serious/critical 为 0 且 color-contrast 为 0,e2e/quality.spec.ts; proof/checks/axe.log,Q3
+R3-07,R3,15 组文本配色对比度 ≥ 4.5:1,02-inputs/design/tokens.json; e2e/quality.spec.ts; proof/checks/contrast.log,Q4
+R3-08,R3,Lighthouse 桌面三次中位数 ≥ 90；首屏 JS ≤ 200KB gzip；外域请求 0,03-reference/scripts/lighthouse-audit.mjs; 03-reference/scripts/verify.mjs,proof/checks/lighthouse.log; first-load-js.log; external-requests.log,Q5; Q6; Q7
+R3-09,R3,禁用 JS 首屏主文案仍在服务端 HTML；390px 无横向滚动；关键区块盒子偏差 ≤ 8px,src/app/page.tsx; src/app/globals.css; 02-inputs/design/layout-spec.json,e2e/home.spec.ts; e2e/quality.spec.ts; proof/checks/layout-boxes.log,F12; V8; V9
+R3-10,R3,28 条 rubric 与 3 个反例,04-rubric/rubric.md; 04-rubric/rubric.csv; tests/negative-controls.test.ts,proof/checks/negative-controls.log,AC3

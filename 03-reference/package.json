@@ -1,0 +1,35 @@
+{
+  "name": "jichuan-optics-bench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "霁川薄膜光学企业官网 — Visual Coding 困难题参考实现（Next.js 15 App Router）",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "golden": "python scripts/golden.py",
+    "audit": "node scripts/lighthouse-audit.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "axe-core": "4.14.1",
+    "lighthouse": "13.9.1",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
+  "overrides": {
+    "devtools-protocol": "0.0.1781925"
+  }
+}

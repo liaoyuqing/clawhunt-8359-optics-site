@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "schema": "jichuan-golden-queries-v1",
+    "note": "12 组选型查询，覆盖筛选、角度、对比清单与空结果"
+  },
+  "queries": [
+    {
+      "id": "Q01",
+      "substrate": "all",
+      "band": "all",
+      "angle": 30,
+      "compare": [
+        "bbar-vis",
+        "bbar-nir",
+        "dual-band-ar"
+      ]
+    },
+    {
+      "id": "Q02",
+      "substrate": "bk7",
+      "band": "vis",
+      "angle": 0,
+      "compare": [
+        "bbar-vis",
+        "shortpass-500"
+      ]
+    },
+    {
+      "id": "Q03",
+      "substrate": "fused-silica",
+      "band": "uv",
+      "angle": 15,
+      "compare": [
+        "bbar-uv"
+      ]
+    },
+    {
+      "id": "Q04",
+      "substrate": "all",
+      "band": "nir",
+      "angle": 45,
+      "compare": [
+        "bbar-nir",
+        "bandpass-850",
+        "bbar-nir-sapphire"
+      ]
+    },
+    {
+      "id": "Q05",
+      "substrate": "sapphire",
+      "band": "nir",
+      "angle": 60,
+      "compare": [
+        "bbar-nir-sapphire"
+      ]
+    },
+    {
+      "id": "Q06",
+      "substrate": "all",
+      "band": "laser",
+      "angle": 0,
+      "compare": [
+        "hrf-532",
+        "hrf-1064"
+      ]
+    },
+    {
+      "id": "Q07",
+      "substrate": "bk7",
+      "band": "vis-nir",
+      "angle": 30,
+      "compare": [
+        "dual-band-ar",
+        "longpass-650"
+      ]
+    },
+    {
+      "id": "Q08",
+      "substrate": "all",
+      "band": "vis-nir",
+      "angle": 15,
+      "compare": [
+        "dual-band-ar",
+        "longpass-650"
+      ]
+    },
+    {
+      "id": "Q09",
+      "substrate": "fused-silica",
+      "band": "vis",
+      "angle": 45,
+      "compare": [
+        "shortpass-500"
+      ]
+    },
+    {
+      "id": "Q10",
+      "substrate": "bk7",
+      "band": "nir",
+      "angle": 0,
+      "compare": [
+        "bandpass-850"
+      ]
+    },
+    {
+      "id": "Q11",
+      "substrate": "sapphire",
+      "band": "uv",
+      "angle": 30,
+      "compare": [
+        "uv-bandpass-340"
+      ]
+    },
+    {
+      "id": "Q12",
+      "substrate": "sapphire",
+      "band": "vis-nir",
+      "angle": 30,
+      "compare": []
+    }
+  ]
+}

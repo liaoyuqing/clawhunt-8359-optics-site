@@ -1,0 +1,26 @@
+combo | expectedSlugs | actualSlugs | result
+all×all | bbar-vis,bbar-nir,bbar-uv,dual-band-ar,hrf-532,hrf-1064,shortpass-500,longpass-650,bandpass-850,bbar-sapphire,uv-bandpass-340,bbar-nir-sapphire | bbar-vis,bbar-nir,bbar-uv,dual-band-ar,hrf-532,hrf-1064,shortpass-500,longpass-650,bandpass-850,bbar-sapphire,uv-bandpass-340,bbar-nir-sapphire | PASS
+all×uv | bbar-uv,uv-bandpass-340 | bbar-uv,uv-bandpass-340 | PASS
+all×vis | bbar-vis,shortpass-500,bbar-sapphire | bbar-vis,shortpass-500,bbar-sapphire | PASS
+all×nir | bbar-nir,bandpass-850,bbar-nir-sapphire | bbar-nir,bandpass-850,bbar-nir-sapphire | PASS
+all×vis-nir | dual-band-ar,longpass-650 | dual-band-ar,longpass-650 | PASS
+all×laser | hrf-532,hrf-1064 | hrf-532,hrf-1064 | PASS
+bk7×all | bbar-vis,bbar-nir,dual-band-ar,hrf-532,longpass-650,bandpass-850 | bbar-vis,bbar-nir,dual-band-ar,hrf-532,longpass-650,bandpass-850 | PASS
+bk7×uv | (empty) | (empty) | EMPTY_STATE_PASS
+bk7×vis | bbar-vis | bbar-vis | PASS
+bk7×nir | bbar-nir,bandpass-850 | bbar-nir,bandpass-850 | PASS
+bk7×vis-nir | dual-band-ar,longpass-650 | dual-band-ar,longpass-650 | PASS
+bk7×laser | hrf-532 | hrf-532 | PASS
+fused-silica×all | bbar-uv,hrf-1064,shortpass-500 | bbar-uv,hrf-1064,shortpass-500 | PASS
+fused-silica×uv | bbar-uv | bbar-uv | PASS
+fused-silica×vis | shortpass-500 | shortpass-500 | PASS
+fused-silica×nir | (empty) | (empty) | EMPTY_STATE_PASS
+fused-silica×vis-nir | (empty) | (empty) | EMPTY_STATE_PASS
+fused-silica×laser | hrf-1064 | hrf-1064 | PASS
+sapphire×all | bbar-sapphire,uv-bandpass-340,bbar-nir-sapphire | bbar-sapphire,uv-bandpass-340,bbar-nir-sapphire | PASS
+sapphire×uv | uv-bandpass-340 | uv-bandpass-340 | PASS
+sapphire×vis | bbar-sapphire | bbar-sapphire | PASS
+sapphire×nir | bbar-nir-sapphire | bbar-nir-sapphire | PASS
+sapphire×vis-nir | (empty) | (empty) | EMPTY_STATE_PASS
+sapphire×laser | (empty) | (empty) | EMPTY_STATE_PASS
+combos=24

@@ -1,0 +1,6 @@
+golden written: 04-rubric\golden\golden.json
+systems: 12 checkpoints: 288 queries: 12
+  H1 裸 BK7 基底 / 550 nm / 0° T% = 95.7872
+  H2 单层 MgF₂ 99.6 nm / BK7 / 550 nm / 0° T% = 98.7159
+  H3 单层 MgF₂ 99.6 nm / BK7 / 550 nm / 30°（s、p 平均） T% = 98.5931
+queries matched: [12, 1, 1, 3, 1, 2, 2, 2, 1, 2, 1, 0]

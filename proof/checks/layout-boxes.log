@@ -1,0 +1,3 @@
+home.h1 | spec=96,200,640,148 | actual=96,200,640,148 | delta={"dx":0,"dy":0,"dw":0,"dh":0} | maxAbs=0.00 | tolerance=8 | PASS
+home.primaryCta | spec=96,468,250,56 | actual=96,468,250,56 | delta={"dx":0,"dy":0,"dw":0,"dh":0} | maxAbs=0.00 | tolerance=8 | PASS
+films.firstCard | spec=96,316,384,248 | actual=96,316,384,248 | delta={"dx":0,"dy":0,"dw":0,"dh":0} | maxAbs=0.00 | tolerance=8 | PASS

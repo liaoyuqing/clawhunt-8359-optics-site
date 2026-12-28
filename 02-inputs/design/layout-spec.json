@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "schema": "jichuan-layout-spec-v1",
+    "note": "参考实现关键区块在 1440×900 视口下的目标包围盒（CSS 像素），容差 8px；对应参考设计图 home-desktop.svg 与 films-desktop.svg"
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "tolerancePx": 8,
+  "boxes": [
+    {
+      "id": "home.h1",
+      "page": "/",
+      "selector": "h1",
+      "x": 96,
+      "y": 200,
+      "width": 640,
+      "height": 148,
+      "note": "首屏 H1 两行，字号 64 / 行高 74"
+    },
+    {
+      "id": "home.primaryCta",
+      "page": "/",
+      "selector": "[data-testid='hero-primary-cta']",
+      "x": 96,
+      "y": 468,
+      "width": 250,
+      "height": 56,
+      "note": "首屏主 CTA"
+    },
+    {
+      "id": "films.firstCard",
+      "page": "/films",
+      "selector": "[data-testid='film-card']",
+      "x": 96,
+      "y": 316,
+      "width": 384,
+      "height": 248,
+      "note": "膜系库第一张卡片"
+    }
+  ]
+}

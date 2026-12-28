@@ -1,0 +1,931 @@
+{
+  "meta": {
+    "schema": "jichuan-film-systems-v1",
+    "generatedBy": "02-inputs/data/synth_designs.py",
+    "seed": 20261229,
+    "synthetic": true,
+    "note": "教学合成膜系，非厂商实测；厚度单位 nm"
+  },
+  "systems": [
+    {
+      "order": 1,
+      "slug": "bbar-vis",
+      "name": "宽谱增透 BBAR-VIS",
+      "family": "增透膜",
+      "band": "vis",
+      "substrate": "bk7",
+      "designWavelengthNm": 550,
+      "summary": "400–700 nm 可见光宽带增透，六层梯度折射率结构，面向机器视觉镜头与显示前光。",
+      "description": "以 MgF₂ 为空气侧首层，逐层抬升折射率并以 Ta₂O₅ 与基底衔接，压低可见光区的剩余反射。适合对眩光与鬼影敏感的成像镜头、显示面板前光与工业相机窗口。",
+      "applications": [
+        "机器视觉镜头",
+        "显示前光",
+        "工业相机窗口"
+      ],
+      "tags": [
+        "低反射",
+        "可见光",
+        "六层"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 101.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 21.0
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 107.7
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 34.4
+        },
+        {
+          "material": "zro2",
+          "thicknessNm": 90.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 10.7
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 2,
+      "slug": "bbar-nir",
+      "name": "宽谱增透 BBAR-NIR",
+      "family": "增透膜",
+      "band": "nir",
+      "substrate": "bk7",
+      "designWavelengthNm": 925,
+      "summary": "750–1100 nm 近红外宽带增透，服务激光雷达接收窗与近红外成像。",
+      "description": "针对 940 nm 与 1064 nm 附近传感窗口延展的通带设计，六层梯度折射率叠层在近红外区保持低反射，并维持较宽的工艺容差。",
+      "applications": [
+        "激光雷达窗口",
+        "近红外相机",
+        "传感保护片"
+      ],
+      "tags": [
+        "低反射",
+        "近红外",
+        "六层"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 158.8
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 252.6
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 91.8
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 217.4
+        },
+        {
+          "material": "zro2",
+          "thicknessNm": 201.2
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 16.8
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 3,
+      "slug": "bbar-uv",
+      "name": "紫外增透 BBAR-UV",
+      "family": "增透膜",
+      "band": "uv",
+      "substrate": "fused-silica",
+      "designWavelengthNm": 375,
+      "summary": "300–450 nm 紫外–近紫外增透，五层无吸收氧化物组合，面向荧光检测与紫外固化。",
+      "description": "避开在 350 nm 以下有明显吸收的 TiO₂ 等材料，选用 MgF₂、Al₂O₃ 与 HfO₂ 组成五层结构，兼顾紫外透过与附着力。",
+      "applications": [
+        "荧光检测光路",
+        "紫外固化",
+        "光谱仪窗口"
+      ],
+      "tags": [
+        "低反射",
+        "紫外",
+        "五层"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 58.8
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 18.0
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 29.2
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 30.4
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 14.2
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 4,
+      "slug": "dual-band-ar",
+      "name": "双波段增透 Dual-Band AR",
+      "family": "增透膜",
+      "band": "vis-nir",
+      "substrate": "bk7",
+      "designWavelengthNm": 650,
+      "summary": "可见光与近红外双通带增透，中间保留 680–760 nm 过渡带，服务多光谱成像。",
+      "description": "八层结构在两个通带内分别压低反射，中间过渡带不设硬性指标；适合可见光与近红外共光路的双目/多光谱相机窗口。",
+      "applications": [
+        "多光谱成像",
+        "共光路相机",
+        "农业遥感"
+      ],
+      "tags": [
+        "双通带",
+        "可见光",
+        "近红外"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 106.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 8.0
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 83.1
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 207.3
+        },
+        {
+          "material": "zro2",
+          "thicknessNm": 31.3
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 140.6
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 66.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 8.0
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 5,
+      "slug": "hrf-532",
+      "name": "532 nm 高反膜 HRF-532",
+      "family": "高反膜",
+      "band": "laser",
+      "substrate": "bk7",
+      "designWavelengthNm": 532,
+      "summary": "532 nm 绿光激光高反，19 层 Ta₂O₅/SiO₂ 四分之一波长膜堆，0° 入射。",
+      "description": "以 532 nm 为中心的四分之一波长高反堆，交替的 Ta₂O₅ 与 SiO₂ 提供足够折射率对比，适用于绿光激光折叠镜与合束镜。",
+      "applications": [
+        "绿光激光折叠镜",
+        "合束镜",
+        "激光加工头"
+      ],
+      "tags": [
+        "高反射",
+        "532 nm",
+        "19 层"
+      ],
+      "layers": [
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 91.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 63.2
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 6,
+      "slug": "hrf-1064",
+      "name": "1064 nm 高反膜 HRF-1064",
+      "family": "高反膜",
+      "band": "laser",
+      "substrate": "fused-silica",
+      "designWavelengthNm": 1064,
+      "summary": "1064 nm 近红外激光高反，熔融石英基底，面向光纤激光器与激光雷达发射端。",
+      "description": "19 层 Ta₂O₅/SiO₂ 膜堆在 1035–1095 nm 形成高反带，熔融石英基底兼顾热稳定性与低吸收。",
+      "applications": [
+        "光纤激光器",
+        "激光雷达发射端",
+        "激光打标"
+      ],
+      "tags": [
+        "高反射",
+        "1064 nm",
+        "19 层"
+      ],
+      "layers": [
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 183.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 128.9
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 7,
+      "slug": "shortpass-500",
+      "name": "短波通滤光片 SP-500",
+      "family": "截止滤光片",
+      "band": "vis",
+      "substrate": "fused-silica",
+      "designWavelengthNm": 500,
+      "summary": "500 nm 截止短波通，透过蓝绿可见光并阻断 570 nm 以上红光与近红外。",
+      "description": "以 MgF₂ 与 Ta₂O₅ 半波–整波交替的 21 层结构形成短波通边缘，在 570–730 nm 形成阻带，适用于荧光激发/发射分离与色彩测量。",
+      "applications": [
+        "荧光分离滤光",
+        "色彩测量",
+        "机器视觉光源"
+      ],
+      "tags": [
+        "短波通",
+        "截止 500 nm",
+        "21 层"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 35.7
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 92.6
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 25.3
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 187.7
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 60.2
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 92.2
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 178.3
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 89.9
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 78.8
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 80.4
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 98.0
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 76.6
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 123.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 81.9
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 107.5
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 74.9
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 100.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 79.2
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 109.4
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 86.6
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 64.2
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 8,
+      "slug": "longpass-650",
+      "name": "长波通滤光片 LP-650",
+      "family": "截止滤光片",
+      "band": "vis-nir",
+      "substrate": "bk7",
+      "designWavelengthNm": 650,
+      "summary": "650 nm 截止长波通，阻断可见光并透过 720 nm 以上近红外。",
+      "description": "以 MgF₂ 与 Ta₂O₅ 交替的 21 层半波结构堆叠形成长波通边缘，阻带覆盖 455–585 nm，适用于近红外成像与拉曼光谱的激发光隔离。",
+      "applications": [
+        "近红外成像",
+        "拉曼光谱隔离",
+        "夜视补光"
+      ],
+      "tags": [
+        "长波通",
+        "截止 650 nm",
+        "21 层"
+      ],
+      "layers": [
+        {
+          "material": "ta2o5",
+          "thicknessNm": 27.9
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 125.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 39.0
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 61.5
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 20.0
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 119.7
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 55.6
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 91.4
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 66.3
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 101.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 55.1
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 97.7
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 56.5
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 97.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 60.0
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 76.6
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 8.2
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 23.0
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 53.1
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 96.9
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 47.6
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 9,
+      "slug": "bandpass-850",
+      "name": "窄带滤光片 BP-850",
+      "family": "带通滤光片",
+      "band": "nir",
+      "substrate": "bk7",
+      "designWavelengthNm": 850,
+      "summary": "850 nm 窄带滤光，法布里–珀罗腔结构，面向 850 nm 红外补光与生物识别。",
+      "description": "以 2L 间隔层构成法布里–珀罗谐振腔，两侧各四对 Ta₂O₅/SiO₂ 高反层作为反射镜，在 850 nm 形成窄带峰并抑制旁带。",
+      "applications": [
+        "850 nm 补光成像",
+        "生物识别",
+        "光通信滤波"
+      ],
+      "tags": [
+        "带通",
+        "850 nm",
+        "19 层"
+      ],
+      "layers": [
+        {
+          "material": "ta2o5",
+          "thicknessNm": 78.0
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 124.8
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 100.6
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 156.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 90.1
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 130.7
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 100.8
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 125.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 105.7
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 299.3
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 110.5
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 133.5
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 116.9
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 154.7
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 110.0
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 153.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 82.5
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 144.5
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 108.1
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 10,
+      "slug": "bbar-sapphire",
+      "name": "蓝宝石增透 BBAR-Sapphire",
+      "family": "增透膜",
+      "band": "vis",
+      "substrate": "sapphire",
+      "designWavelengthNm": 550,
+      "summary": "蓝宝石基底可见光增透，服务高耐磨窗口与严苛环境传感器。",
+      "description": "针对蓝宝石较高折射率（约 1.77）重新优化六层梯度结构，在保持蓝宝石高硬度优势的同时降低可见光反射。",
+      "applications": [
+        "高耐磨窗口",
+        "严苛环境传感器",
+        "腕表玻璃"
+      ],
+      "tags": [
+        "低反射",
+        "蓝宝石",
+        "六层"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 104.0
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 13.3
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 111.4
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 71.5
+        },
+        {
+          "material": "zro2",
+          "thicknessNm": 48.1
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 12.5
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 11,
+      "slug": "uv-bandpass-340",
+      "name": "紫外窄带滤光片 BP-340",
+      "family": "带通滤光片",
+      "band": "uv",
+      "substrate": "sapphire",
+      "designWavelengthNm": 340,
+      "summary": "340 nm 紫外窄带滤光，蓝宝石基底，面向紫外荧光与水质传感。",
+      "description": "HfO₂/MgF₂ 法布里–珀罗腔窄带设计，避开短波吸收材料；蓝宝石基底在紫外区保持高透过，适用于紫外荧光检测与水质在线传感。",
+      "applications": [
+        "紫外荧光检测",
+        "水质传感",
+        "紫外固化监测"
+      ],
+      "tags": [
+        "带通",
+        "340 nm",
+        "19 层"
+      ],
+      "layers": [
+        {
+          "material": "hfo2",
+          "thicknessNm": 62.0
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 65.5
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 38.7
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 51.4
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 43.3
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 56.9
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 38.3
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 75.4
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 53.8
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 105.0
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 44.4
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 48.8
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 37.9
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 68.6
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 46.7
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 45.0
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 38.4
+        },
+        {
+          "material": "mgf2",
+          "thicknessNm": 57.0
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 44.4
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    },
+    {
+      "order": 12,
+      "slug": "bbar-nir-sapphire",
+      "name": "蓝宝石近红外增透 BBAR-NIR-Sapphire",
+      "family": "增透膜",
+      "band": "nir",
+      "substrate": "sapphire",
+      "designWavelengthNm": 925,
+      "summary": "蓝宝石基底 750–1100 nm 近红外增透，面向户外传感与激光窗口。",
+      "description": "针对蓝宝石基底重新优化的近红外六层增透，兼顾 940 nm 与 1064 nm 窗口，适合户外激光雷达与高温传感窗口。",
+      "applications": [
+        "户外激光雷达",
+        "红外窗口",
+        "激光测距"
+      ],
+      "tags": [
+        "低反射",
+        "蓝宝石",
+        "近红外"
+      ],
+      "layers": [
+        {
+          "material": "mgf2",
+          "thicknessNm": 145.8
+        },
+        {
+          "material": "sio2",
+          "thicknessNm": 25.9
+        },
+        {
+          "material": "al2o3",
+          "thicknessNm": 278.7
+        },
+        {
+          "material": "hfo2",
+          "thicknessNm": 111.8
+        },
+        {
+          "material": "zro2",
+          "thicknessNm": 55.9
+        },
+        {
+          "material": "ta2o5",
+          "thicknessNm": 50.1
+        }
+      ],
+      "seed": 20261229,
+      "synthetic": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "schema": "jichuan-materials-v1",
+    "generatedBy": "02-inputs/data/synth_designs.py",
+    "synthetic": true,
+    "wavelengthUnit": "nm",
+    "wavelengthRangeNm": [
+      300,
+      1200
+    ],
+    "dispersion": "n(λ) = A + B/λ² + C/λ⁴（λ 单位 nm，B、C 量纲随 λ 幂次）；全部材料 k = 0（无损介质）",
+    "note": "教学合成色散参数，非厂商实测；基底取各向同性近似，蓝宝石仅取寻常光（o 光）"
+  },
+  "ambient": {
+    "id": "air",
+    "name": "空气",
+    "n": 1.0
+  },
+  "materials": {
+    "bk7": {
+      "name": "BK7 硼硅光学玻璃",
+      "formula": "B₂O₃–SiO₂",
+      "role": "substrate",
+      "A": 1.503,
+      "B": 4090.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "教学用近似色散，n(550 nm)≈1.5165"
+    },
+    "fused-silica": {
+      "name": "熔融石英",
+      "formula": "SiO₂",
+      "role": "substrate",
+      "A": 1.445,
+      "B": 4400.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "教学用近似色散，n(550 nm)≈1.4595"
+    },
+    "sapphire": {
+      "name": "蓝宝石（o 光）",
+      "formula": "Al₂O₃",
+      "role": "substrate",
+      "A": 1.76,
+      "B": 3260.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "教学用近似色散，n(550 nm)≈1.7708；仅取寻常光"
+    },
+    "mgf2": {
+      "name": "氟化镁 MgF₂",
+      "formula": "MgF₂",
+      "role": "film",
+      "A": 1.369,
+      "B": 3300.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "低折射率层，教学用近似色散"
+    },
+    "sio2": {
+      "name": "二氧化硅 SiO₂",
+      "formula": "SiO₂",
+      "role": "film",
+      "A": 1.445,
+      "B": 4400.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "低折射率层，教学用近似色散"
+    },
+    "al2o3": {
+      "name": "氧化铝 Al₂O₃",
+      "formula": "Al₂O₃",
+      "role": "film",
+      "A": 1.605,
+      "B": 7500.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "中折射率层，教学用近似色散"
+    },
+    "hfo2": {
+      "name": "氧化铪 HfO₂",
+      "formula": "HfO₂",
+      "role": "film",
+      "A": 1.955,
+      "B": 13500.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "高折射率层，教学用近似色散"
+    },
+    "zro2": {
+      "name": "氧化锆 ZrO₂",
+      "formula": "ZrO₂",
+      "role": "film",
+      "A": 2.005,
+      "B": 13500.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "高折射率层，教学用近似色散"
+    },
+    "ta2o5": {
+      "name": "五氧化二钽 Ta₂O₅",
+      "formula": "Ta₂O₅",
+      "role": "film",
+      "A": 2.05,
+      "B": 15000.0,
+      "C": 0.0,
+      "k": 0.0,
+      "note": "高折射率层，教学用近似色散"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "tool": "lighthouse",
+    "version": "13.9.1",
+    "preset": "desktop",
+    "viewport": "1440x900",
+    "runs": 3,
+    "url": "/",
+    "thresholds": {
+      "performanceMedian": 90
+    },
+    "note": "Q5 以桌面预设三次中位数判定；mobileReference 为一次移动端 4x CPU 减速参考，不参与判定；不保存含本机地址的完整报告"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "performanceScore": 100,
+      "fcpMs": 476,
+      "lcpMs": 476,
+      "tbtMs": 68,
+      "cls": 0,
+      "speedIndexMs": 587
+    },
+    {
+      "run": 2,
+      "performanceScore": 100,
+      "fcpMs": 329,
+      "lcpMs": 329,
+      "tbtMs": 12,
+      "cls": 0,
+      "speedIndexMs": 452
+    },
+    {
+      "run": 3,
+      "performanceScore": 100,
+      "fcpMs": 262,
+      "lcpMs": 262,
+      "tbtMs": 0,
+      "cls": 0,
+      "speedIndexMs": 344
+    }
+  ],
+  "medianPerformance": 100,
+  "mobileReference": {
+    "run": 1,
+    "performanceScore": 89,
+    "fcpMs": 760,
+    "lcpMs": 760,
+    "tbtMs": 451,
+    "cls": 0,
+    "speedIndexMs": 1502
+  },
+  "pass": true
+}

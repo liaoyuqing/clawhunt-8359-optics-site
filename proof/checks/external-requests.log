@@ -1,0 +1,10 @@
+/ | external=0 | totalExternal=0
+/films | external=0 | totalExternal=0
+/selector?substrate=all&band=all&angle=30&compare=bbar-vis,bbar-nir,dual-band-ar | external=0 | totalExternal=0
+/films/dual-band-ar | external=0 | totalExternal=0
+/capabilities | external=0 | totalExternal=0
+/applications | external=0 | totalExternal=0
+/quality | external=0 | totalExternal=0
+/contact | external=0 | totalExternal=0
+sameOriginRequests=117
+externalTotal=0

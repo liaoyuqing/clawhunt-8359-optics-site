@@ -1,0 +1,110 @@
+
+> jichuan-optics-bench@1.0.0 verify
+> node scripts/verify.mjs
+
+
+[verify] typecheck
+
+[verify] unit tests
+
+ RUN  v3.2.4 <repo>/03-reference
+
+ ✓ tests/selector.test.ts (8 tests) 17ms
+ ✓ tests/negative-controls.test.ts (3 tests) 41ms
+ ✓ tests/optics.test.ts (9 tests) 530ms
+ ✓ tests/inquiry.test.ts (12 tests) 211ms
+
+ Test Files  4 passed (4)
+      Tests  32 passed (32)
+   Start at  04:21:38
+   Duration  97.57s (transform 663ms, setup 0ms, collect 1.48s, tests 799ms, environment 2ms, prepare 1.11s)
+
+
+[verify] production build
+   ▲ Next.js 15.5.31
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 6.6s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/22) ...
+   Generating static pages (5/22) 
+   Generating static pages (10/22) 
+   Generating static pages (16/22) 
+ ✓ Generating static pages (22/22)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      168 B         106 kB
+├ ○ /_not-found                            131 B         103 kB
+├ ƒ /api/health                            131 B         103 kB
+├ ƒ /api/inquiry                           131 B         103 kB
+├ ○ /applications                          168 B         106 kB
+├ ○ /capabilities                          168 B         106 kB
+├ ○ /contact                              2.7 kB         105 kB
+├ ○ /films                                 170 B         106 kB
+├ ● /films/[slug]                          170 B         106 kB
+├   ├ /films/bbar-vis
+├   ├ /films/bbar-nir
+├   ├ /films/bbar-uv
+├   └ [+9 more paths]
+├ ○ /quality                               170 B         106 kB
+└ ○ /selector                            9.12 kB         115 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/255-f5a6d2adaaea6ff5.js       46.3 kB
+  ├ chunks/4bd1b696-0974a6438dfebcf8.js  54.2 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[verify] 启动生产服务，端口=3210
+
+[verify] playwright e2e
+
+Running 26 tests using 1 worker
+
+  ok  1 e2e\films-selector.spec.ts:15:1 › 膜系库渲染 12 张卡片，卡片层级与设计规格一致 (3.7s)
+  ok  2 e2e\films-selector.spec.ts:70:1 › 12 个详情页由数据生成：标题、层数与性能表逐页匹配 (10.5s)
+  ok  3 e2e\films-selector.spec.ts:82:1 › 未知路由与未知膜系返回 404 页面 (2.4s)
+  ok  4 e2e\films-selector.spec.ts:93:1 › 选型器默认状态：12 个结果、空对比、空图表 (2.7s)
+  ok  5 e2e\films-selector.spec.ts:105:1 › 筛选结果与 12 膜系数据在全部 24 种基底×波段组合下一致 (7.5s)
+  ok  6 e2e\films-selector.spec.ts:134:1 › 加入、移除、清空对比；第 4 个被拒并给出 aria-live 提示 (2.1s)
+  ok  7 e2e\films-selector.spec.ts:171:1 › 冷开分享 URL 可还原筛选、角度与对比清单；刷新不丢 (2.1s)
+  ok  8 e2e\films-selector.spec.ts:191:1 › 浏览器后退与前进可还原对比清单 (1.2s)
+  ok  9 e2e\films-selector.spec.ts:210:1 › 非法参数回退默认；空结果有提示且可清除筛选 (1.2s)
+  ok 10 e2e\films-selector.spec.ts:234:1 › 图表图例与坐标轴可读，切换入射角会重算数值与曲线 (1.6s)
+  ok 11 e2e\form.spec.ts:25:1 › 表单 UI：空表单与非法邮箱被服务端 422 拒绝，修正后 201 并写入演示库 (6.5s)
+  ok 12 e2e\form.spec.ts:63:1 › API：五类非法输入均返回 422 与字段错误，未写入记录 (158ms)
+  ok 13 e2e\form.spec.ts:96:1 › API：合法提交 201 且持久化为一行；同一提交号重复 POST 返回原记录 200 且不新增 (425ms)
+  ok 14 e2e\home.spec.ts:4:1 › 首屏 H1 与主 CTA 完整可见、不被遮挡，位于首屏视口内 (4.0s)
+  ok 15 e2e\home.spec.ts:38:1 › 品牌色、字号角色与栅格间距符合设计令牌 (1.5s)
+  ok 16 e2e\home.spec.ts:82:1 › 禁用 JavaScript 时首屏主文案与曲线仍在服务端 HTML 中 (3.5s)
+  ok 17 e2e\home.spec.ts:98:1 › 390px 下 8 个页面均无横向滚动 (7.8s)
+  ok 18 e2e\navigation.spec.ts:13:1 › 主导航 7 个栏目全部可达，标题与 aria-current 正确 (4.3s)
+  ok 19 e2e\navigation.spec.ts:26:1 › 跳到主要内容链接可用，且焦点态可见 (3.2s)
+  ok 20 e2e\navigation.spec.ts:53:3 › 移动端菜单 › 开合、键盘焦点、Escape 关闭并返回按钮、键盘导航 (3.8s)
+  ok 21 e2e\quality.spec.ts:12:1 › axe：12 次页面扫描的 serious/critical 为 0，color-contrast 违规为 0 (13.0s)
+  ok 22 e2e\quality.spec.ts:64:1 › 文本对比度抽检：所有正文/按钮/图例配色 token 对均 ≥ 4.5:1 (11ms)
+  ok 23 e2e\quality.spec.ts:106:1 › 运行期外域请求为 0（8 个页面完整走查） (8.4s)
+  ok 24 e2e\quality.spec.ts:129:1 › 首页首屏 JS 资源 gzip 总量 ≤ 200 KB (3.8s)
+  ok 25 e2e\quality.spec.ts:166:1 › 关键区块 bounding box 与 layout-spec 偏差 ≤ 8px (4.8s)
+  ok 26 e2e\screenshots.spec.ts:6:1 › 生成参考实现取证截图（桌面 5 张、移动 3 张） (14.1s)
+
+  26 passed (2.0m)
+
+[verify] lighthouse
+tool=lighthouse@13.9.1 preset=desktop viewport=1440x900 runs=3 url=/
+run=1 | performance=100 | FCP=476ms | LCP=476ms | TBT=68ms | CLS=0 | SI=587ms
+run=2 | performance=100 | FCP=329ms | LCP=329ms | TBT=12ms | CLS=0 | SI=452ms
+run=3 | performance=100 | FCP=262ms | LCP=262ms | TBT=0ms | CLS=0 | SI=344ms
+medianPerformance=100
+threshold=90
+result=PASS
+mobileReference(not judged)=run=1 | performance=89 | FCP=760ms | LCP=760ms | TBT=451ms | CLS=0 | SI=1502ms
+
+[verify] 完成，退出码 0

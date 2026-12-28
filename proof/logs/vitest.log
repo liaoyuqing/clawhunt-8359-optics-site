@@ -1,0 +1,13 @@
+
+ RUN  v3.2.4 <repo>/03-reference
+
+ ✓ tests/selector.test.ts (8 tests) 16ms
+ ✓ tests/negative-controls.test.ts (3 tests) 39ms
+ ✓ tests/inquiry.test.ts (12 tests) 124ms
+ ✓ tests/optics.test.ts (9 tests) 433ms
+
+ Test Files  4 passed (4)
+      Tests  32 passed (32)
+   Start at  04:17:22
+   Duration  10.71s (transform 1.06s, setup 0ms, collect 2.12s, tests 612ms, environment 2ms, prepare 1.47s)
+

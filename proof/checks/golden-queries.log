@@ -1,0 +1,14 @@
+Q01 | all×all@30° | matched=12 [bbar-vis,bbar-nir,bbar-uv,dual-band-ar,hrf-532,hrf-1064,shortpass-500,longpass-650,bandpass-850,bbar-sapphire,uv-bandpass-340,bbar-nir-sapphire] | compared=3 | PASS
+Q02 | bk7×vis@0° | matched=1 [bbar-vis] | compared=2 | PASS
+Q03 | fused-silica×uv@15° | matched=1 [bbar-uv] | compared=1 | PASS
+Q04 | all×nir@45° | matched=3 [bbar-nir,bandpass-850,bbar-nir-sapphire] | compared=3 | PASS
+Q05 | sapphire×nir@60° | matched=1 [bbar-nir-sapphire] | compared=1 | PASS
+Q06 | all×laser@0° | matched=2 [hrf-532,hrf-1064] | compared=2 | PASS
+Q07 | bk7×vis-nir@30° | matched=2 [dual-band-ar,longpass-650] | compared=2 | PASS
+Q08 | all×vis-nir@15° | matched=2 [dual-band-ar,longpass-650] | compared=2 | PASS
+Q09 | fused-silica×vis@45° | matched=1 [shortpass-500] | compared=1 | PASS
+Q10 | bk7×nir@0° | matched=2 [bbar-nir,bandpass-850] | compared=1 | PASS
+Q11 | sapphire×uv@30° | matched=1 [uv-bandpass-340] | compared=1 | PASS
+Q12 | sapphire×vis-nir@30° | matched=0 [] | compared=0 | PASS
+queriesMatched=12/12
+result=PASS

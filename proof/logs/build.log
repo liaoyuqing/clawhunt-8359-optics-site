@@ -1,0 +1,44 @@
+
+> jichuan-optics-bench@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.31
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 7.9s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/22) ...
+   Generating static pages (5/22) 
+   Generating static pages (10/22) 
+   Generating static pages (16/22) 
+ ✓ Generating static pages (22/22)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      168 B         106 kB
+├ ○ /_not-found                            131 B         103 kB
+├ ƒ /api/health                            131 B         103 kB
+├ ƒ /api/inquiry                           131 B         103 kB
+├ ○ /applications                          168 B         106 kB
+├ ○ /capabilities                          168 B         106 kB
+├ ○ /contact                              2.7 kB         105 kB
+├ ○ /films                                 170 B         106 kB
+├ ● /films/[slug]                          170 B         106 kB
+├   ├ /films/bbar-vis
+├   ├ /films/bbar-nir
+├   ├ /films/bbar-uv
+├   └ [+9 more paths]
+├ ○ /quality                               170 B         106 kB
+└ ○ /selector                            9.12 kB         115 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/255-f5a6d2adaaea6ff5.js       46.3 kB
+  ├ chunks/4bd1b696-0974a6438dfebcf8.js  54.2 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

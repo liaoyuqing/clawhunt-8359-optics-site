@@ -1,0 +1,15 @@
+runs=12
+/ | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/films | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/selector?substrate=all&band=all&angle=30&compare=bbar-vis,bbar-nir | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/films/bbar-vis | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/capabilities | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/applications | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/quality | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/contact | 1440x900 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/ | 390x844 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/films | 390x844 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/selector?substrate=all&band=all&angle=30&compare=bbar-vis,bbar-nir | 390x844 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+/contact | 390x844 | violations=0 | serious/critical=0 | color-contrast=0 | ids=none
+TOTAL serious/critical=0
+TOTAL color-contrast=0

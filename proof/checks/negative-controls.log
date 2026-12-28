@@ -1,0 +1,4 @@
+rubric 反例（故意构造，预期判否）
+case=第4个对比被加入 | expected=否(拒绝) | actual=kind=full,compare=3 | judged=否
+case=曲线偏1个百分点 | threshold=0.5pp | maxErrorPp=1.0000 | judged=否
+case=未勾选同意仍201 | expected=422 | actual=status=422,stored=false | judged=否

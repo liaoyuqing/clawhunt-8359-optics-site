@@ -1,0 +1,5 @@
+checkpoints=288
+thresholdPp=0.5
+maxErrorPp=0.000050
+handcalc=H1=95.7872% | H2=98.7159% | H3=98.5931%
+result=PASS
